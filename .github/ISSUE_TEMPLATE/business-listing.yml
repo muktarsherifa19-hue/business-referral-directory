@@ -1,0 +1,49 @@
+name: Business listing request
+description: Ask to discuss a listing or referral partnership. Do not share private information.
+title: "Business listing request: "
+labels: ["listing-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public, so your request will be visible to anyone. Share only information you are authorized to make public. A request does not guarantee publication or a referral arrangement.
+  - type: input
+    id: business
+    attributes:
+      label: Business name
+      description: Use the public-facing name of the business.
+      placeholder: Example Business
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category and service area
+      description: Tell us what the business does and the city/region/country it serves.
+      placeholder: Home repairs, Toronto, Canada
+    validations:
+      required: true
+  - type: input
+    id: public-url
+    attributes:
+      label: Public website or social profile
+      description: Optional. Submit only links you are authorized to share.
+      placeholder: https://example.com
+    validations:
+      required: false
+  - type: textarea
+    id: public-description
+    attributes:
+      label: Proposed public description
+      description: A short, factual description suitable for a public listing.
+    validations:
+      required: true
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Permission and disclosure
+      options:
+        - label: I am the business owner or authorized to submit this request, and I consent to this information being public in this issue.
+          required: true
+        - label: I understand that any paid referral arrangement must be agreed separately in writing before publication.
+          required: true
