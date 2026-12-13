@@ -2,9 +2,14 @@
 
 A public starter site for introducing independent businesses to customers. The site only publishes listings with the business owner's permission and clearly discloses any paid referral relationship.
 
-## Preview and publishing
+## One-time publishing setup
 
-The site is deployed to GitHub Pages automatically when changes are pushed to `main`. After the first workflow run, check **Settings → Pages** for the published URL. If Pages is not enabled yet, choose **GitHub Actions** as the build and deployment source there.
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source.
+3. Open **Actions** and approve the pending deployment run if GitHub asks.
+4. Check the latest **Deploy website to GitHub Pages** run. When it succeeds, the site will be at https://muktarsherifa19-hue.github.io/business-referral-directory/.
+
+After setup, changes pushed to `main` deploy automatically.
 
 ## Before launch
 
